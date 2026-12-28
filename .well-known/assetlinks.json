@@ -1,1 +1,8 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.arenax.app",
+    "sha256_cert_fingerprints": ["20:6F:D5:2B:74:72:09:9B:F7:71:10:A2:0F:62:19:FD:02:25:99:00:3F:2C:F3:2A:56:8C:8B:DA:FB:C5:5F:64"]
+  }
+}]
